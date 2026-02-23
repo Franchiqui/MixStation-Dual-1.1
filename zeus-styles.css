@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic%2BSans%2BMS&family=Tahoma&display=swap');
+
+/* Estilos generados por zeus Studio */
+/* Fecha: 10/2/2026, 17:29:19 */
+/* IMPORTANTE: Este archivo debe ser importado en tu aplicación para que los estilos persistan */
+/* Agrega esto en tu layout.tsx o _app.tsx: import "./zeus-styles.css"; */
+
+[data-component-id="text-4xl-div-nth-child-1-h1-nth-child-1-mixstation-dual-zeus"] {
+  font-family: "Comic Sans MS", sans-serif !important;
+  font-size: 49px !important;
+  font-weight: 900 !important;
+  color: #ffffff !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+  color: #ffffff !important;
+  -webkit-text-stroke: 2.5px #00FF00 !important;
+  text-stroke: 2.5px #00FF00 !important;
+  text-shadow: 2px 15px 6px rgba(0, 255, 0, 0.5) !important;
+}
+
+[data-component-id="text-gray-300-div-nth-child-1-p-nth-child-2-technological-dj-studio-f"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 1px solid transparent !important;
+  border-radius: 8px !important;
+  padding: 16px !important;
+  margin: 0px !important;
+  position: relative !important;
+  left: -18px !important;
+  top: 0px !important;
+  display: block !important;
+  src: "" !important;
+  alt: "" !important;
+  font-family: Tahoma, sans-serif !important;
+  font-size: 27px !important;
+  font-weight: 400 !important;
+  color: #00FF00 !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+  color: #00FF00 !important;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.1) !important;
+}
+
+[data-component-id="w-full-div-nth-child-2-canvas-nth-child-1"] {
+  background-image: url(https://components.zeus-ia.com:/api/serve-upload?fileName=1770740815588_oxqyul.png) !important;
+  background-size: 194% auto !important;
+  background-position: 42% 47% !important;
+  background-repeat: no-repeat !important;
+  position: relative !important;
+  z-index: 0 !important;
+  &::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    background-image: url(https://components.zeus-ia.com:/api/serve-upload?fileName=1770740815588_oxqyul.png) !important;
+    background-size: 194% auto !important;
+    background-position: 42% 47% !important;
+    background-repeat: no-repeat !important;
+    opacity: 0.1 !important;
+    z-index: -1 !important;
+  }
+  background: transparent !important;
+}
+

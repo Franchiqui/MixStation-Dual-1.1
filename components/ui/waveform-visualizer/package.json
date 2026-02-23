@@ -1,0 +1,39 @@
+{
+  "name": "@your-username/waveform-visualizer",
+  "version": "1.0.0",
+  "description": "A reusable audio waveform visualization component for React",
+  "main": "dist/index.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc && tsc -p tsconfig.esm.json",
+    "prepare": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "audio",
+    "visualization",
+    "waveform",
+    "react",
+    "component"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/waveform-visualizer"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/waveform-visualizer/issues"
+  },
+  "homepage": "https://github.com/your-username/waveform-visualizer#readme"
+}
